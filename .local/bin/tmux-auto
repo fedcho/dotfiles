@@ -3,7 +3,7 @@
 if [[ $# -eq 1 ]]; then
   dir_name=$(realpath "$1")
 else
-  dir_name=$(find ~/projects ~/projects/halpme -type d -maxdepth 1 | fzf)
+  dir_name=$(find ~/projects ~/projects/parim -type d -maxdepth 1 | fzf)
 fi
 
 if [[ -z $dir_name ]]; then
