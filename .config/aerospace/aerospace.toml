@@ -138,7 +138,7 @@ alt-quote = 'mode service'
 
 [workspace-to-monitor-force-assignment]
 M = ['built-in', 'secondary'] 
-Y = ['built-in', 'secondary'] 
+Y = ['secondary', 'built-in'] 
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
