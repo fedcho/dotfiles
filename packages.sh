@@ -57,10 +57,10 @@ brew install --cask font-symbols-only-nerd-font
 
 # apps
 brew install --cask wezterm
+brew install --cask omniwm
+brew install --cask homerow
 brew install --cask spotify
 brew install --cask raycast
 brew install --cask appcleaner
 brew install --cask google-chrome
-brew install --cask homerow
-brew install --cask nikitabobko/tap/aerospace
 brew install --cask slack

@@ -28,7 +28,7 @@ defaults write com.apple.finder FXPreferredViewStyle -string "Nlsv"
 defaults write com.apple.finder FXDefaultSearchScope -string "SCcf"
 
 # --- Spaces (Displays) ---
-defaults write com.apple.spaces spans-displays -bool true
+defaults write com.apple.spaces spans-displays -bool false
 
 # --- Keyboard ---
 defaults write NSGlobalDomain KeyRepeat -int 2
