@@ -3,3 +3,4 @@
 session.vim
 .cache
 .DS_store
+/.config/omniwm/omniwm-config.d.luau

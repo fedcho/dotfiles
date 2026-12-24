@@ -185,7 +185,7 @@ local settings: OmniWMSettings = {
         size = 16,
     },
     general = {
-        animationSpeed = 1,
+        animationSpeed = 0.5,
         animationsEnabled = true,
         defaultLayoutType = "niri",
         focusBorderFadeIn = false,
@@ -1419,7 +1419,7 @@ local settings: OmniWMSettings = {
         revealModifier = "off",
         showAccentHighlights = true,
         showFloatingWindows = false,
-        showItemBackgrounds = true,
+        showItemBackgrounds = false,
         showLabels = true,
         solidBlackBackground = false,
         systemStatsButton = false,
@@ -1455,7 +1455,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "248AA883-2261-4D45-943C-79C0E46A232B",
-            layoutType = "niri",
+            layoutType = "dwindle",
             monitorAssignment = {
                 type = "main",
             },
@@ -1470,7 +1470,6 @@ local settings: OmniWMSettings = {
             name = "5",
         },
         {
-            displayName = "❤️",
             id = "5953F2BF-A378-4266-91B2-287174C4FA4D",
             layoutType = "niri",
             monitorAssignment = {
@@ -1479,7 +1478,6 @@ local settings: OmniWMSettings = {
             name = "6",
         },
         {
-            displayName = "🚀",
             id = "A7D5E104-6985-4516-8ED5-07F144F2A33D",
             layoutType = "niri",
             monitorAssignment = {
