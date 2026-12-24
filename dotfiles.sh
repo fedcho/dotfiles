@@ -8,6 +8,7 @@ DOTFILES=(
 	".tmux.conf"
 	".wezterm.lua"
 	".zshenv"
+	".codex/AGENTS.md"
 	".config/aerospace"
 	".config/fish/config.fish"
 	".config/fish/functions/fish_user_key_bindings.fish"
@@ -59,8 +60,8 @@ EOF
 
 cmd_apply() {
 	for dotfile in "${DOTFILES[@]}"; do
-		src="${PWD}/${dotfile}"
-		target="${HOME}/${dotfile}"
+		src="${PWD}/${dotfile%%:*}"
+		target="${HOME}/${dotfile#*:}"
 
 		if $verbose; then echo "Linking $src -> $target"; fi
 
