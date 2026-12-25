@@ -9,7 +9,6 @@ DOTFILES=(
 	".wezterm.lua"
 	".zshenv"
 	".codex/AGENTS.md"
-	".codex/keybindings.json"
 	".config/fish/config.fish"
 	".config/fish/functions/fish_user_key_bindings.fish"
 	".config/fish/functions/loadenv.fish"
