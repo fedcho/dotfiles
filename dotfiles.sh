@@ -10,7 +10,6 @@ DOTFILES=(
 	".zshenv"
 	".codex/AGENTS.md"
 	".codex/keybindings.json"
-	".config/aerospace"
 	".config/fish/config.fish"
 	".config/fish/functions/fish_user_key_bindings.fish"
 	".config/fish/functions/loadenv.fish"

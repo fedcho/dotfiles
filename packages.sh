@@ -27,7 +27,6 @@ brew install entr
 brew install zoxide
 brew install fd
 brew install bat
-brew install felixkratz/formulae/borders
 
 # terminal apps
 brew install neovim
