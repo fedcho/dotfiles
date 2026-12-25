@@ -2,6 +2,9 @@ return {
     profiles = {
         default = {
             widgets = {
+                omniwm = {
+                    iconColor = "#FFFFFFE6",
+                },
                 workspaces = {
                     compact = true,
                     indicator = "numbers",
