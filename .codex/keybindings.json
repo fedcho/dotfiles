@@ -1,0 +1,10 @@
+[
+  {
+    "command": "hotkeyWindow",
+    "key": "Alt+Space"
+  },
+  {
+    "command": "openAvatarOverlay",
+    "key": null
+  }
+]
