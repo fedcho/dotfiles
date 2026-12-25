@@ -484,19 +484,19 @@ local settings: OmniWMSettings = {
             id = "switchWorkspace.previous",
         },
         {
-            binding = "Option+Left Arrow",
+            binding = "Unassigned",
             id = "focus.left",
         },
         {
-            binding = "Option+Down Arrow",
+            binding = "Unassigned",
             id = "focus.down",
         },
         {
-            binding = "Option+Up Arrow",
+            binding = "Unassigned",
             id = "focus.up",
         },
         {
-            binding = "Option+Right Arrow",
+            binding = "Unassigned",
             id = "focus.right",
         },
         {
@@ -552,11 +552,11 @@ local settings: OmniWMSettings = {
             id = "centerVisibleColumns",
         },
         {
-            binding = "Control+Option+Shift+Up Arrow",
+            binding = "Unassigned",
             id = "moveWindowToWorkspaceUp",
         },
         {
-            binding = "Control+Option+Shift+Down Arrow",
+            binding = "Unassigned",
             id = "moveWindowToWorkspaceDown",
         },
         {
@@ -604,19 +604,19 @@ local settings: OmniWMSettings = {
             id = "moveColumnToWorkspace.8",
         },
         {
-            binding = "Option+Shift+Left Arrow",
+            binding = "Unassigned",
             id = "move.left",
         },
         {
-            binding = "Option+Shift+Down Arrow",
+            binding = "Unassigned",
             id = "move.down",
         },
         {
-            binding = "Option+Shift+Up Arrow",
+            binding = "Unassigned",
             id = "move.up",
         },
         {
-            binding = "Option+Shift+Right Arrow",
+            binding = "Unassigned",
             id = "move.right",
         },
         {
@@ -696,11 +696,11 @@ local settings: OmniWMSettings = {
             id = "toggleNativeFullscreen",
         },
         {
-            binding = "Control+Option+Shift+Left Arrow",
+            binding = "Unassigned",
             id = "moveColumn.left",
         },
         {
-            binding = "Control+Option+Shift+Right Arrow",
+            binding = "Unassigned",
             id = "moveColumn.right",
         },
         {
