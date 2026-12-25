@@ -1,70 +1,15 @@
--- local wm = omniwm
--- local cmd = wm.cmd
--- local bind = wm.keymap.set
--- local service = wm.keymap.mode("service", { oneShot = true })
---
--- bind("Option+Semicolon", service)
--- bind("Option+Quote", service)
---
--- local workspaces = { "U", "I", "O", "P", "A", "S", "D", "F", "M", "Y" }
--- for number, key in ipairs(workspaces) do
---     bind("Option+" .. key, cmd.switchWorkspace(number))
---     bind(key, cmd.moveToWorkspace(number), { mode = "service", label = "Move to " .. key })
--- end
--- bind("Option+Tab", cmd.switchWorkspace("back-and-forth"))
---
--- local directions = { H = "left", J = "down", K = "up", L = "right" }
--- for key, direction in pairs(directions) do
---     bind("Option+" .. key, cmd.focus(direction))
---     bind(key, cmd.moveColumn(direction), { mode = "service", label = "Swap " .. direction })
---     bind("Shift+" .. key, cmd.move(direction), { mode = "service", label = "Join or extract " .. direction })
--- end
---
--- bind("Option+Comma", cmd.resizeFocused("shrink"))
--- bind("Option+Period", cmd.resizeFocused("grow"))
--- bind("Option+Slash", cmd.toggleSplit())
--- bind("Option+Shift+Slash", cmd.swapSplit())
--- bind("T", cmd.toggleFocusedWindowFloating(), { mode = "service" })
--- bind("R", cmd.balanceSizes(), { mode = "service" })
---
--- local function nextMonitorDirection(monitors)
---     if not monitors or #monitors < 2 then
---         return
---     end
---     for i, monitor in ipairs(monitors) do
---         if monitor.current then
---             local source = monitor.frame
---             local target = monitors[i % #monitors + 1].frame
---             if not source or not target then
---                 return
---             end
---             local dx = target.x - source.x + (target.width - source.width) / 2
---             local dy = target.y - source.y + (target.height - source.height) / 2
---             if math.abs(dx) > math.abs(dy) then
---                 return dx > 0 and "right" or "left"
---             elseif dy ~= 0 then
---                 return dy > 0 and "up" or "down"
---             end
---         end
---     end
--- end
---
--- local monitorReads = { "monitors", "frames", "details" }
--- bind("Option+Shift+Tab", function(ctx)
---     local direction = nextMonitorDirection(ctx.monitors)
---     if direction and ctx.workspace then
---         wm.dispatch("workspace", "move-to-monitor", ctx.workspace, direction, { force = true })
---     end
--- end, { reads = monitorReads, label = "Move workspace to next display" })
---
--- bind("N", function(ctx)
---     local direction = nextMonitorDirection(ctx.monitors)
---     if direction and ctx.windowId then
---         wm.dispatch(cmd.moveToMonitor(direction))
---     end
--- end, { mode = "service", reads = monitorReads, label = "Move window to next display" })
---
--- local function ignore() end
--- bind("Command+H", ignore, { label = "Block Hide" })
--- bind("Option+Command+H", ignore, { label = "Block Hide Others" })
--- bind("Command+M", ignore, { label = "Block Minimize" })
+local wm = omniwm
+local cmd = wm.cmd
+local bind = wm.keymap.set
+
+local directions = { H = "left", J = "down", K = "up", L = "right" }
+for key, direction in pairs(directions) do
+    bind("Option+" .. key, cmd.focus(direction))
+    bind("Option+Shift+" .. key, cmd.move(direction))
+    bind("Option+Shift+Control+" .. key, cmd.moveColumn(direction))
+end
+
+local function ignore() end
+bind("Command+H", ignore, { label = "Block Hide" })
+bind("Option+Command+H", ignore, { label = "Block Hide Others" })
+bind("Command+M", ignore, { label = "Block Minimize" })

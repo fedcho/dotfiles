@@ -1238,7 +1238,7 @@ local settings: OmniWMSettings = {
             id = "toggleQuakeTerminal",
         },
         {
-            binding = "Option+Shift+L",
+            binding = "Unassigned",
             id = "toggleWorkspaceLayout",
         },
         {
@@ -1455,7 +1455,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "248AA883-2261-4D45-943C-79C0E46A232B",
-            layoutType = "dwindle",
+            layoutType = "niri",
             monitorAssignment = {
                 type = "main",
             },
