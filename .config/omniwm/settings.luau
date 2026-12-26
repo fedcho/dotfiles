@@ -2,7 +2,7 @@
 local settings: OmniWMSettings = {
     appRules = {
         {
-            assignToWorkspace = "1",
+            assignToWorkspace = "7",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.google.Chrome",
             id = "486CEFA6-69AA-4A3C-AF27-BCD38F4F138B",
@@ -10,7 +10,7 @@ local settings: OmniWMSettings = {
             minWidth = 500,
         },
         {
-            assignToWorkspace = "1",
+            assignToWorkspace = "7",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.apple.Safari",
             id = "81426D13-C1A5-475E-AFBC-00BBA05042D0",
@@ -18,7 +18,7 @@ local settings: OmniWMSettings = {
             minWidth = 574,
         },
         {
-            assignToWorkspace = "1",
+            assignToWorkspace = "7",
             assignToWorkspaceForAllWindows = true,
             bundleId = "org.mozilla.firefox",
             id = "005C00D3-F665-47F8-BDAE-D80790E9E46B",
@@ -26,7 +26,7 @@ local settings: OmniWMSettings = {
             minWidth = 500,
         },
         {
-            assignToWorkspace = "2",
+            assignToWorkspace = "8",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.tinyspeck.slackmacgap",
             id = "4A1BFFA7-45DE-4B41-B0F7-1621F05B590D",
@@ -34,7 +34,7 @@ local settings: OmniWMSettings = {
             minWidth = 800,
         },
         {
-            assignToWorkspace = "3",
+            assignToWorkspace = "9",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.openai.codex",
             id = "6A31F08A-4051-4354-B439-42F4C71894A3",
@@ -42,7 +42,7 @@ local settings: OmniWMSettings = {
             minWidth = 800,
         },
         {
-            assignToWorkspace = "3",
+            assignToWorkspace = "9",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.anthropic.claudefordesktop",
             id = "C63AF9D6-0D03-4070-B397-9144CB7946E1",
@@ -50,7 +50,7 @@ local settings: OmniWMSettings = {
             minWidth = 800,
         },
         {
-            assignToWorkspace = "4",
+            assignToWorkspace = "10",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.github.wez.wezterm",
             id = "7876C9EF-437E-4D4F-9C27-B1B02F4AABCE",
@@ -58,7 +58,7 @@ local settings: OmniWMSettings = {
             minWidth = 90,
         },
         {
-            assignToWorkspace = "7",
+            assignToWorkspace = "4",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.apple.MobileSMS",
             id = "552FB77D-BF0E-4737-90A6-B5BC6986C579",
@@ -66,7 +66,7 @@ local settings: OmniWMSettings = {
             minWidth = 660,
         },
         {
-            assignToWorkspace = "7",
+            assignToWorkspace = "4",
             assignToWorkspaceForAllWindows = true,
             bundleId = "net.whatsapp.WhatsApp",
             id = "2CF86D8E-359C-45A6-AEE9-0A5E54E8CF80",
@@ -74,7 +74,7 @@ local settings: OmniWMSettings = {
             minWidth = 700,
         },
         {
-            assignToWorkspace = "7",
+            assignToWorkspace = "4",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.apple.FaceTime",
             id = "8B5B538B-CC2C-44AF-904D-2866E0A26753",
@@ -82,7 +82,7 @@ local settings: OmniWMSettings = {
             minWidth = 480,
         },
         {
-            assignToWorkspace = "8",
+            assignToWorkspace = "3",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.spotify.client",
             id = "2DE9390B-0DB4-4D0C-9ABA-06F76F1D4EA9",
@@ -398,6 +398,14 @@ local settings: OmniWMSettings = {
         {
             binding = "Option+Shift+9",
             id = "moveToWorkspace.8",
+        },
+        {
+            binding = "Option+0",
+            id = "switchWorkspace.9",
+        },
+        {
+            binding = "Option+Shift+0",
+            id = "moveToWorkspace.9",
         },
         {
             binding = "Unassigned",
@@ -1522,6 +1530,15 @@ local settings: OmniWMSettings = {
                 type = "specificDisplay",
             },
             name = "9",
+        },
+        {
+            displayName = "0",
+            id = "16B7DF46-5F87-47FC-A1E3-C45B5C999BDB",
+            layoutType = "niri",
+            monitorAssignment = {
+                type = "secondary",
+            },
+            name = "10",
         },
     },
 }
