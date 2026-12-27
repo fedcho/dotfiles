@@ -195,7 +195,7 @@ local settings: OmniWMSettings = {
         size = 16,
     },
     general = {
-        animationSpeed = 0.5,
+        animationSpeed = 1.5,
         animationsEnabled = true,
         defaultLayoutType = "niri",
         focusBorderFadeIn = false,
