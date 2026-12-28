@@ -24,4 +24,6 @@ fish_add_path -m ~/.local/bin
 if status is-interactive
   fzf --fish | source
   zoxide init fish | source
+  mise activate fish | source
 end
+

@@ -7,6 +7,11 @@ if ! command -v brew >/dev/null 2>&1; then
 	eval "$(/opt/homebrew/bin/brew shellenv)"
 fi
 
+if ! command -v mise >/dev/null 2>&1; then
+	echo "Installing Mise..."
+	curl -fsSL https://mise.run | sh
+fi
+
 echo "Installing brew packages..."
 
 # shells
@@ -43,7 +48,6 @@ brew install tree-sitter-cli
 
 # package managers
 brew install fisher
-brew install mise
 
 # containers
 brew install docker
