@@ -24,6 +24,7 @@ brew install zsh-vi-mode
 # command-line tools
 brew install fzf
 brew install gh
+brew install worktrunk
 brew install jq
 brew install ripgrep
 brew install trash

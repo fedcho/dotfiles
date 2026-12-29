@@ -27,11 +27,13 @@ DOTFILES=(
 	".config/opencode/themes"
 	".config/pgcli/config"
 	".config/wezterm"
+	".config/worktrunk/config.toml"
 	".config/zsh/.p10k.zsh"
 	".config/zsh/.zshrc"
 	".config/zsh/functions"
 	".local/bin/tmux-auto"
 	".local/bin/tmux-session-picker"
+	".local/bin/tmux-worktree-picker"
 	".local/bin/tmux-url-picker"
 	".tmux/themes"
 )

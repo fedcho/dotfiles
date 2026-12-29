@@ -25,5 +25,6 @@ if status is-interactive
   fzf --fish | source
   zoxide init fish | source
   mise activate fish | source
+  command -q wt; and command wt config shell init fish | source
 end
 
