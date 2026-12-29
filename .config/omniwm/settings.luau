@@ -175,12 +175,12 @@ local settings: OmniWMSettings = {
         crossesMonitorAtEdge = false,
         edgeNavigationEnabled = true,
         edgeNavigationInterval = 1.5,
-        followsMouse = false,
+        followsMouse = true,
         followsMouseOnlyFullyVisible = false,
         followsWindowToMonitor = false,
         lockModifier = "off",
         moveCrossesMonitorAtEdge = false,
-        moveMouseToFocusedWindow = false,
+        moveMouseToFocusedWindow = true,
         parkingEdgeMasksEnabled = true,
         raiseOnMouseFocus = false,
     },
@@ -1366,8 +1366,26 @@ local settings: OmniWMSettings = {
         widthPercent = 50,
     },
     routing = {
-        arrangements = {},
-        mode = "macOS",
+        arrangements = {
+            {
+                id = "3A1AC1FF-0698-4A1E-BF86-C048B87DDB6A",
+                monitors = {
+                    {
+                        gridColumn = 1,
+                        gridRow = 0,
+                        monitorDisplayUUID = "52EA7C28-D73D-4A6F-9502-CA04CE381506",
+                        monitorName = "DELL P2725QE",
+                    },
+                    {
+                        gridColumn = 0,
+                        gridRow = 0,
+                        monitorDisplayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
+                        monitorName = "Built-in Retina Display",
+                    },
+                },
+            },
+        },
+        mode = "custom",
     },
     scratchpads = {
         autoHide = false,
@@ -1451,7 +1469,11 @@ local settings: OmniWMSettings = {
             id = "AD36F001-C57E-41A5-AC1D-DF5249D007F0",
             layoutType = "niri",
             monitorAssignment = {
-                type = "main",
+                type = "specificDisplay",
+                output = {
+                    displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
+                    name = "Built-in Retina Display",
+                },
             },
             name = "1",
         },
@@ -1459,7 +1481,11 @@ local settings: OmniWMSettings = {
             id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F",
             layoutType = "niri",
             monitorAssignment = {
-                type = "main",
+                type = "specificDisplay",
+                output = {
+                    displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
+                    name = "Built-in Retina Display",
+                },
             },
             name = "2",
         },
@@ -1467,7 +1493,11 @@ local settings: OmniWMSettings = {
             id = "BEB842B5-E894-4791-9FD1-397C3CDD3538",
             layoutType = "niri",
             monitorAssignment = {
-                type = "main",
+                type = "specificDisplay",
+                output = {
+                    displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
+                    name = "Built-in Retina Display",
+                },
             },
             name = "3",
         },
@@ -1475,7 +1505,11 @@ local settings: OmniWMSettings = {
             id = "248AA883-2261-4D45-943C-79C0E46A232B",
             layoutType = "niri",
             monitorAssignment = {
-                type = "main",
+                type = "specificDisplay",
+                output = {
+                    displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
+                    name = "Built-in Retina Display",
+                },
             },
             name = "4",
         },
@@ -1499,11 +1533,7 @@ local settings: OmniWMSettings = {
             id = "A7D5E104-6985-4516-8ED5-07F144F2A33D",
             layoutType = "niri",
             monitorAssignment = {
-                output = {
-                    displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
-                    name = "Built-in Retina Display",
-                },
-                type = "specificDisplay",
+                type = "main",
             },
             name = "7",
         },
@@ -1511,11 +1541,7 @@ local settings: OmniWMSettings = {
             id = "0E18F6B0-345A-4078-8B21-33641F07A861",
             layoutType = "niri",
             monitorAssignment = {
-                output = {
-                    displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
-                    name = "Built-in Retina Display",
-                },
-                type = "specificDisplay",
+                type = "main",
             },
             name = "8",
         },
@@ -1523,11 +1549,7 @@ local settings: OmniWMSettings = {
             id = "8D4D711C-2B2F-4FEC-86BF-FA952037738A",
             layoutType = "niri",
             monitorAssignment = {
-                output = {
-                    displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230",
-                    name = "Built-in Retina Display",
-                },
-                type = "specificDisplay",
+                type = "main",
             },
             name = "9",
         },
@@ -1536,7 +1558,7 @@ local settings: OmniWMSettings = {
             id = "16B7DF46-5F87-47FC-A1E3-C45B5C999BDB",
             layoutType = "niri",
             monitorAssignment = {
-                type = "secondary",
+                type = "main",
             },
             name = "10",
         },
