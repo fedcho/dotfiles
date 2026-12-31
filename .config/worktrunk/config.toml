@@ -1,5 +1,8 @@
 worktree-path = "{{ repo_path }}/../{{ repo }}.{{ branch | sanitize }}"
 
+[switch]
+cd = false
+
 [post-start]
 tmux = '''
 tmux-auto {{ worktree_path }} 2>/dev/null || tmux has-session -t ={{ worktree_name | replace(".", "_") }}

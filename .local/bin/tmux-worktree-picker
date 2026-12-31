@@ -1,3 +1,25 @@
 #!/usr/bin/env bash
 
-exec wt switch --no-cd -x tmux-auto -- .
+repo=
+entries=()
+while IFS= read -r -d '' field; do
+  case $field in
+    'worktree '*)
+      path=${field#worktree }
+      repo=${repo:-${path##*/}}
+      ;;
+    'branch refs/heads/'*)
+      [[ -d $path ]] && entries+=("${field#branch refs/heads/}"$'\t'"$path")
+      ;;
+  esac
+done < <(git worktree list --porcelain -z)
+
+[[ ${#entries[@]} -eq 0 ]] && exit 0
+sel=$(
+  printf '%s\0' "${entries[@]}" |
+    fzf --tmux center,35%,40% --no-sort --read0 --delimiter $'\t' --with-nth 1 \
+      --border rounded --border-label " 󰘬 $repo "
+)
+[[ -z $sel ]] && exit 0
+
+exec tmux-auto "${sel#*$'\t'}"
